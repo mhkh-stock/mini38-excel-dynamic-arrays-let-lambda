@@ -1,0 +1,37 @@
+order_id,order_date,region,category,product,channel,quantity,unit_price_pkr,discount_pct,revenue_pkr,cost_pkr,order_code
+SS-001,2026-11-01,Karachi,Spices,Turmeric 500g,Online,2,900,0,1800,1080,SS-001|Karachi|Online
+SS-002,2026-11-02,Peshawar,Spices,Chilli Flakes 250g,Retail,5,700,5,3325,2100,SS-002|Peshawar|Retail
+SS-003,2026-11-03,Islamabad,Dry Fruit,Almonds 1kg,Online,1,3200,10,2880,2240,SS-003|Islamabad|Online
+SS-004,2026-11-04,Lahore,Dry Fruit,Raisins 500g,Retail,8,1100,0,8800,5280,SS-004|Lahore|Retail
+SS-005,2026-11-05,Karachi,Tea,Green Tea 250g,Online,3,1500,15,3825,2700,SS-005|Karachi|Online
+SS-006,2026-11-06,Karachi,Tea,Kehwa Blend 250g,Retail,12,1300,10,14040,9360,SS-006|Karachi|Retail
+SS-007,2026-11-07,Peshawar,Honey,Acacia Honey 500g,Online,4,2400,20,7680,6240,SS-007|Peshawar|Online
+SS-008,2026-11-08,Islamabad,Honey,Wild Honey 250g,Retail,6,1600,5,9120,6240,SS-008|Islamabad|Retail
+SS-009,2026-11-09,Lahore,Spices,Turmeric 500g,Online,2,900,0,1800,1080,SS-009|Lahore|Online
+SS-010,2026-11-10,Karachi,Spices,Chilli Flakes 250g,Retail,10,700,5,6650,4200,SS-010|Karachi|Retail
+SS-011,2026-11-11,Karachi,Dry Fruit,Almonds 1kg,Online,1,3200,10,2880,2240,SS-011|Karachi|Online
+SS-012,2026-11-12,Peshawar,Dry Fruit,Raisins 500g,Retail,7,1100,0,7700,4620,SS-012|Peshawar|Retail
+SS-013,2026-11-13,Islamabad,Tea,Green Tea 250g,Online,2,1500,15,2550,1800,SS-013|Islamabad|Online
+SS-014,2026-11-14,Lahore,Tea,Kehwa Blend 250g,Retail,5,1300,10,5850,3900,SS-014|Lahore|Retail
+SS-015,2026-11-15,Karachi,Honey,Acacia Honey 500g,Online,1,2400,20,1920,1560,SS-015|Karachi|Online
+SS-016,2026-11-16,Karachi,Honey,Wild Honey 250g,Retail,8,1600,5,12160,8320,SS-016|Karachi|Retail
+SS-017,2026-11-17,Peshawar,Spices,Turmeric 500g,Online,3,900,0,2700,1620,SS-017|Peshawar|Online
+SS-018,2026-11-18,Islamabad,Spices,Chilli Flakes 250g,Retail,12,700,5,7980,5040,SS-018|Islamabad|Retail
+SS-019,2026-11-19,Lahore,Dry Fruit,Almonds 1kg,Online,4,3200,10,11520,8960,SS-019|Lahore|Online
+SS-020,2026-11-20,Karachi,Dry Fruit,Raisins 500g,Retail,6,1100,0,6600,3960,SS-020|Karachi|Retail
+SS-021,2026-11-21,Karachi,Tea,Green Tea 250g,Online,2,1500,15,2550,1800,SS-021|Karachi|Online
+SS-022,2026-11-22,Peshawar,Tea,Kehwa Blend 250g,Retail,10,1300,10,11700,7800,SS-022|Peshawar|Retail
+SS-023,2026-11-23,Islamabad,Honey,Acacia Honey 500g,Online,1,2400,20,1920,1560,SS-023|Islamabad|Online
+SS-024,2026-11-24,Lahore,Honey,Wild Honey 250g,Retail,7,1600,5,10640,7280,SS-024|Lahore|Retail
+SS-025,2026-11-25,Karachi,Spices,Turmeric 500g,Online,2,900,0,1800,1080,SS-025|Karachi|Online
+SS-026,2026-11-26,Karachi,Spices,Chilli Flakes 250g,Retail,5,700,5,3325,2100,SS-026|Karachi|Retail
+SS-027,2026-11-27,Peshawar,Dry Fruit,Almonds 1kg,Online,1,3200,10,2880,2240,SS-027|Peshawar|Online
+SS-028,2026-11-28,Islamabad,Dry Fruit,Raisins 500g,Retail,8,1100,0,8800,5280,SS-028|Islamabad|Retail
+SS-029,2026-11-01,Lahore,Tea,Green Tea 250g,Online,3,1500,15,3825,2700,SS-029|Lahore|Online
+SS-030,2026-11-02,Karachi,Tea,Kehwa Blend 250g,Retail,12,1300,10,14040,9360,SS-030|Karachi|Retail
+SS-031,2026-11-03,Karachi,Honey,Acacia Honey 500g,Online,4,2400,20,7680,6240,SS-031|Karachi|Online
+SS-032,2026-11-04,Peshawar,Honey,Wild Honey 250g,Retail,6,1600,5,9120,6240,SS-032|Peshawar|Retail
+SS-033,2026-11-05,Islamabad,Spices,Turmeric 500g,Online,2,900,0,1800,1080,SS-033|Islamabad|Online
+SS-034,2026-11-06,Lahore,Spices,Chilli Flakes 250g,Retail,10,700,5,6650,4200,SS-034|Lahore|Retail
+SS-035,2026-11-07,Karachi,Dry Fruit,Almonds 1kg,Online,1,3200,10,2880,2240,SS-035|Karachi|Online
+SS-036,2026-11-08,Karachi,Dry Fruit,Raisins 500g,Retail,7,1100,0,7700,4620,SS-036|Karachi|Retail

@@ -1,0 +1,102 @@
+{
+  "total_revenue": 219090,
+  "total_cost": 148360,
+  "gross_profit": 70730,
+  "margin_pct": 32.28,
+  "orders": 36,
+  "karachi_big_count": 3,
+  "karachi_big_revenue": 40240,
+  "karachi_big_ids": [
+    "SS-006",
+    "SS-016",
+    "SS-030"
+  ],
+  "top_order_id": "SS-006",
+  "top_order_revenue": 14040,
+  "top_product": "Kehwa Blend 250g",
+  "bottom_order_revenue": 1800,
+  "unique_categories": [
+    "Spices",
+    "Dry Fruit",
+    "Tea",
+    "Honey"
+  ],
+  "unique_regions": [
+    "Islamabad",
+    "Karachi",
+    "Lahore",
+    "Peshawar"
+  ],
+  "exactly_once_categories": [],
+  "sequence_1_12": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "top5_ids": [
+    "SS-006",
+    "SS-030",
+    "SS-016",
+    "SS-022",
+    "SS-019"
+  ],
+  "top5_revenue": 63460,
+  "page2_ids": [
+    "SS-024",
+    "SS-008",
+    "SS-032",
+    "SS-004",
+    "SS-028"
+  ],
+  "split_example": [
+    "SS-001",
+    "Karachi",
+    "Online"
+  ],
+  "textbefore_example": "SS-001",
+  "textafter_example": "Karachi|Online",
+  "vstack_rows": 36,
+  "first_half_rows": 22,
+  "second_half_rows": 14,
+  "discounted_example": 2720,
+  "reduce_total": 219090,
+  "scan_last": 219090,
+  "scan_first3": [
+    1800,
+    5125,
+    8005
+  ],
+  "byrow_profit_total": 70730,
+  "byrow_max": 4680,
+  "bycol_sums": [
+    183,
+    219090,
+    148360
+  ],
+  "map_margin_first": 40.0,
+  "rev_by_cat": {
+    "Spices": 37830,
+    "Dry Fruit": 62640,
+    "Tea": 58380,
+    "Honey": 60240
+  },
+  "rev_by_region": {
+    "Islamabad": 35050,
+    "Karachi": 89850,
+    "Lahore": 49085,
+    "Peshawar": 45105
+  },
+  "karachi_count": 15,
+  "karachi_revenue": 89850,
+  "max_revenue": 14040,
+  "total_qty": 183
+}
