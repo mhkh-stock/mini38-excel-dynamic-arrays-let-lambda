@@ -292,6 +292,7 @@ def write_workbook():
         ws["A2"] = f"Business question: {question}"
         ws["A3"] = "Formula (plain text):"
         ws["A4"] = plain
+        ws["A4"].data_type = "s"  # plain-text display, not a live formula
         ws["A5"] = ("Live Excel 365 formula in B5 (spills from there; "
                     "keep the spill range empty or Excel shows #SPILL!). "
                     "LibreOffice 24.2 shows #NAME? here — expected table below is the proof.")

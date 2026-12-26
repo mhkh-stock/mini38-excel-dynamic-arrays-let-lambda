@@ -129,6 +129,7 @@ def main():
         check(f"{sheet} live formula has {token}", formula.startswith("=") and token in formula,
               formula)
         check(f"{sheet} plain formula shown", str(wb[sheet]["A4"].value).startswith("="))
+        check(f"{sheet} plain formula is text not formula", wb[sheet]["A4"].data_type != "f")
     eq("L01 expected first row", [wb["L01_FILTER"].cell(row=8, column=j).value
                                   for j in (1, 2, 3)],
        [kb[0]["order_id"], "Karachi", kb[0]["revenue_pkr"]])
